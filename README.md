@@ -1,2 +1,3 @@
 # CTF-writeup
-Focus Reverse Engineering &amp; Binary Exploitation
+
+Focus Reverse Engineering, Binary Exploitation &amp; Open-Source Intelligence

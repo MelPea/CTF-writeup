@@ -24,7 +24,7 @@ The final flag must be based **only** on this date.
 
 Using an exact-match search (`"holehe"`), I located Github repository of Holehe.
 
-https://github.com/megadose/holehe
+[https://github.com/megadose/holehe](https://github.com/megadose/holehe)
 
 Not only we identified the creator's username which is **megadose** but also his email address listed on **README**.
 
@@ -38,25 +38,33 @@ Not only we identified the creator's username which is **megadose** but also his
 
 However, you can find the date by using **PGP public key**.
 
-**PGP** (Pretty Good Privacy) has two keys, Public Key & Private Key. Public Key is for your contacts to encrypt their messages for you while private key is for decrypting incoming messages they sent.
+!!! info "**PGP** (Pretty Good Privacy)"
 
-![](./images/ga-mft-open-pgp-diagram-2021.png.webp)
+    Pretty Good Privacy (PGP) is a cryptographic system used to encrypt, decrypt, and digitally sign messages, emails, files, and storage drives.
+
+PGP has two keys, Public Key & Private Key. Public Key is for your contacts to encrypt their messages for you while private key is for decrypting incoming messages they sent.
+
+![](./images/ga-mft-open-pgp-diagram-2021.png)
 
 *Image source: [Open PGP Encryption Tool](https://www.goanywhere.com/products/goanywhere-mft/encryption/open-pgp)*
-
-
 
 Proton Mail use PGP for end-to-end encryption and normally generates a PGP key when the account is created and publishes via Web Key Directory protocol.
 
 As i said, PGP public key is meant to be for public so Proton Mail acts as a keyserver allowing other email programs to get the key for use.
 
-On the official site about generating key ( https://proton.me/support/download-public-private-key#generating-keys ) showing how you can download your own public key or someone else's with this link: `https://mail-api.proton.me/pks/lookup?op=get&search=[replacehere@protonmail.com]`. This link provides you `pubkey.asc` as the public key of [replacehere@protonmail.com] that you can inspect with `gpg` (GnuPG).
+On the official site about generating key ( https://proton.me/support/download-public-private-key#generating-keys ) showing how you can download your own public key or someone else's with this link: 
+
+```
+https://mail-api.proton.me/pks/lookup?op=get&search=[replacehere@protonmail.com]
+```
+
+This link provides you `pubkey.asc` as the public key of [replacehere@protonmail.com] that you can inspect with `gpg` (GnuPG).
 
 ---
 
 Today I'm introducing the tool for this, **Prot1ntelligence**
 
-https://github.com/C3n7ral051nt4g3ncy/Prot1ntelligence
+[https://github.com/C3n7ral051nt4g3ncy/Prot1ntelligence](https://github.com/C3n7ral051nt4g3ncy/Prot1ntelligence)
 
 **Prot1ntelligence** is a Python script for finding intelligence on Protonmail users.
 
@@ -112,5 +120,3 @@ OSINT{14-01-2021}
 - [Prot1ntelligence (GitHub)](https://github.com/C3n7ral051nt4g3ncy/Prot1ntelligence)
 - [How to download your public and private keys](https://proton.me/support/download-public-private-key#generating-keys)
 - [Open PGP Encryption Tool](https://www.goanywhere.com/products/goanywhere-mft/encryption/open-pgp)
-
-
