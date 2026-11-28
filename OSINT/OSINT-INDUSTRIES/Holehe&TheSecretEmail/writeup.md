@@ -34,11 +34,11 @@ Not only we identified the creator's username which is **megadose** but also his
 
 ## Step 2: Finding the Date
 
-Proton Mail** is a privacy-based email service which does not display account date of creation directly.
+**Proton Mail** is a privacy-based email service which does not display account date of creation directly.
 
 However, you can find the date by using **PGP public key**.
 
-PGP** (Pretty Good Privacy) has two keys, Public Key & Private Key. Public Key is for your contacts to encrypt their messages for you while private key is for decrypting incoming messages they sent.
+**PGP** (Pretty Good Privacy) has two keys, Public Key & Private Key. Public Key is for your contacts to encrypt their messages for you while private key is for decrypting incoming messages they sent.
 
 ![](./images/ga-mft-open-pgp-diagram-2021.png.webp)
 
