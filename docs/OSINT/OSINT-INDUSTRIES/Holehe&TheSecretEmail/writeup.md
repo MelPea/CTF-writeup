@@ -94,12 +94,9 @@ PGP Key Date and Creation Time: 2021-01-14 09:41:06 UTC
 Encryption Standard : ECC Curve25519
 ```
 
-Now we get a flag for this challenge 
+Now we get the flag for this challenge in format:
 
-<details>
-<summary>Click to reveal Flag</summary>
-
-OSINT{14-01-2021}
+**OSINT{DD-MM-YYYY}**
 
 </details>
 
